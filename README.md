@@ -13,12 +13,12 @@ I am also currently deepening my Python skills in the field of Data Analysis.
 ### Languages
 
 <!-- TECHSTACK:AUTO:START -->
-<sub>Automatically calculated from 44 repositories (public &amp; private) · each repository weighted equally</sub>
+<sub>Automatically calculated from 46 repositories (public &amp; private) · each repository weighted equally</sub>
 
-![Python 59%](https://img.shields.io/badge/Python-59%25-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript 18%](https://img.shields.io/badge/TypeScript-18%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript 16%](https://img.shields.io/badge/JavaScript-16%25-444C56?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Other 7%](https://img.shields.io/badge/Other-7%25-555555?style=flat-square)
+![Python 57%](https://img.shields.io/badge/Python-57%25-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript 17%](https://img.shields.io/badge/TypeScript-17%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript 17%](https://img.shields.io/badge/JavaScript-17%25-444C56?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Other 9%](https://img.shields.io/badge/Other-9%25-555555?style=flat-square)
 <!-- TECHSTACK:AUTO:END -->
 
 ### Frameworks & Tools
@@ -76,4 +76,4 @@ Open to collaboration on local-AI projects – reach out via 📧 marcusmoser [a
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Mac80Mo&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
-<sub>Last updated: `2026-11-24 05:07 (Europe/Berlin)`</sub>
+<sub>Last updated: `2026-12-04 05:06 (Europe/Berlin)`</sub>
