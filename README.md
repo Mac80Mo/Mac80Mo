@@ -13,7 +13,7 @@ I am also currently deepening my Python skills in the field of Data Analysis.
 ### Languages
 
 <!-- TECHSTACK:AUTO:START -->
-<sub>Automatically calculated from 46 repositories (public &amp; private) · each repository weighted equally</sub>
+<sub>Automatically calculated from 47 repositories (public &amp; private) · each repository weighted equally</sub>
 
 ![Python 57%](https://img.shields.io/badge/Python-57%25-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript 17%](https://img.shields.io/badge/TypeScript-17%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -76,4 +76,4 @@ Open to collaboration on local-AI projects – reach out via 📧 marcusmoser [a
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Mac80Mo&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
-<sub>Last updated: `2026-12-10 05:08 (Europe/Berlin)`</sub>
+<sub>Last updated: `2026-12-11 05:08 (Europe/Berlin)`</sub>
